@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://coronatreeguys.com/sitemap.xml
